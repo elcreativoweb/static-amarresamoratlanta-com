@@ -1,0 +1,14 @@
+{
+    "domain": "amarresamoratlanta.com",
+    "base_url": "https:\/\/amarresamoratlanta.com",
+    "pages": 18,
+    "assets": 148,
+    "total_files": 166,
+    "total_size_mb": 12.75,
+    "output_dir": "\/tmp\/static-export\/amarresamoratlanta.com",
+    "pages_failed": [
+        "https:\/\/amarresamoratlanta.com\/wp-sitemap.xml"
+    ],
+    "assets_failed": [],
+    "generated_at": "2026-06-02 04:32:42"
+}
